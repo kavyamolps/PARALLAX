@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Web Design Mastery | Adventure Parallax</title>
+  </head>
+  <body>
+    <div class="parallax__container">
+      <img src="assets/bg-1.jpg" alt="parallax" />
+      <img id="bg-2" src="assets/bg-2.png" alt="parallax" />
+      <h1 id="title">EXPLORE</h1>
+      <img id="bg-3" src="assets/bg-3.png" alt="parallax" />
+    </div>
+    <div class="box1">
+      <h1 class="path">Indonesia</h1>
+    </div>
+    <div class="box11">
+      <p style="color: black; padding: 15vh;text-align: justify;font-size:  x-large;">
+        Indonesia, the world’s largest archipelago, is made up of more than 17,000 islands stretching between the Indian and Pacific Oceans. Known for its cultural diversity, Indonesia is home to hundreds of ethnic groups, languages, and traditions. From the serene beaches of Bali and the lush rainforests of Sumatra to the vibrant city life of Jakarta and the natural wonders of Komodo and Raja Ampat, the country offers a unique blend of nature, culture, and history. Rich in biodiversity, Indonesia is often called the "Emerald of the Equator" and continues to be a destination that inspires exploration and discovery.
+      </p>
+    </div>
+    <div class="box2">
+      <h1 class="path">Bali</h1>
+    </div>
+    <div class="box21">
+      <p style="color: black; padding: 15vh;text-align: justify;font-size:  x-large;">
+        Bali, often called the “Island of the Gods,” is one of Indonesia’s most popular destinations, known for its stunning beaches, terraced rice fields, and vibrant culture. The island blends natural beauty with spiritual traditions, offering breathtaking temples, world-class surfing spots, and serene yoga retreats. From the lively nightlife of Seminyak to the peaceful landscapes of Ubud, Bali is a perfect mix of adventure, relaxation, and cultural discovery.
+      </p>
+    </div>
+    <div class="box3">
+      <h1 class="path">Kerala</h1>
+    </div>
+    <div class="box31">
+      <p style="color: black; padding: 15vh;text-align: justify;font-size:  x-large;">
+        Kerala, often called “God’s Own Country,” is a tropical paradise in southern India known for its lush backwaters, serene beaches, and misty hill stations. Rich in culture and tradition, the state is famous for classical art forms, Ayurveda, and vibrant festivals. From the tranquil houseboat rides in Alleppey and the spice plantations of Thekkady to the tea gardens of Munnar and the beaches of Kovalam, Kerala offers a perfect blend of nature, wellness, and heritage.
+      </p>
+    </div>
+    <div class="box4">
+      <h1 class="path">Maldives</h1>
+    </div>
+    <div class="box41">
+      <p style="color: black; padding: 15vh;text-align: justify;font-size:  x-large;">
+        The Maldives, a tropical haven in the Indian Ocean, is world-renowned for its crystal-clear lagoons, vibrant coral reefs, and luxurious overwater villas. Comprising more than a thousand islands, the nation offers a perfect escape for travelers seeking relaxation, adventure, and romance. Whether it’s diving among colorful marine life, enjoying a private sunset on the beach, or indulging in world-class hospitality, the Maldives truly embodies paradise on Earth.
+      </p>
+    </div>
+    <div class="box5">
+      <h1 class="path">Sri Lanka</h1>
+    </div>
+    <div class="box51">
+      <p style="color: black; padding: 15vh;text-align: justify;font-size:  x-large;">
+        Sri Lanka, often called the “Pearl of the Indian Ocean,” is a vibrant island nation known for its golden beaches, lush tea plantations, and ancient cultural heritage. From the sacred city of Kandy and the rock fortress of Sigiriya to the wildlife safaris in Yala and the scenic train rides through Ella, the country offers a rich mix of history, nature, and adventure. With warm hospitality, flavorful cuisine, and breathtaking landscapes, Sri Lanka is a destination that captures the heart of every traveler.
+      </p>
+    </div>
+    <div class="box6">
+      <h1 class="path">Vietnam</h1>
+    </div>
+    <div class="box61">
+      <p style="color: black; padding: 15vh;text-align: justify;font-size:  x-large;">
+         Vietnam, a country of timeless charm, is celebrated for its breathtaking landscapes, vibrant cities, and rich cultural heritage. From the limestone cliffs of Ha Long Bay and the terraced rice fields of Sapa to the bustling streets of Hanoi and Ho Chi Minh City, Vietnam offers a perfect blend of natural beauty and modern energy. With its flavorful cuisine, ancient temples, and warm hospitality, Vietnam is a destination that captivates travelers with every step.
+      </p>
+    </div>
+    <div class="box7">
+      <h1 class="path">Philippines</h1>
+    </div>
+    <div class="box71">
+      <p style="color: black; padding: 15vh;text-align: justify;font-size:  x-large;">
+          The Philippines, an archipelago of over 7,000 islands, is a tropical paradise known for its white-sand beaches, turquoise waters, and vibrant culture. From the world-famous islands of Boracay and Palawan to the rice terraces of Banaue and the lively streets of Manila, the country offers an exciting blend of natural beauty and urban charm. With warm hospitality, rich traditions, and breathtaking adventures like diving, island-hopping, and exploring hidden lagoons, the Philippines is truly a destination that feels like home in paradise.
+      </p>
+    </div>
+
+    <script>
+      var title = document.getElementById("title");
+      var bg_2 = document.getElementById("bg-2");
+      var bg_3 = document.getElementById("bg-3");
+
+
+      document.addEventListener("scroll", (event) => {
+        var positionY = window.scrollY;
+
+        title.style.fontSize = `${100 + positionY * 0.5}px`;
+
+        bg_2.style.top = `-${positionY * 0.5}px`;
+        bg_3.style.top = `-${positionY}px`;
+        bg_3.style.scale = 1 + positionY * 0.001;
+
+      });
+    </script>
+  </body>
+</html>

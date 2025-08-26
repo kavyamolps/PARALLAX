@@ -1,0 +1,170 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: #ffffff;
+}
+
+.parallax__container {
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  background-color: #000000;
+}
+
+.parallax__container::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  height: 5rem;
+  width: 100%;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 1));
+}
+
+.parallax__container img {
+  position: absolute;
+}
+
+.parallax__container h1 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 100px;
+  font-weight: 900;
+}
+
+
+.box1{
+  height: 100vh;
+  width: 100%;
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/8/8e/Bromo-Semeru-Batok-Widodaren.jpg');
+  background-size: cover;
+  background-position: center;
+  display: table;
+  background-attachment: fixed;
+}
+
+.box2{
+  height: 100vh;
+  width: 100%;
+  background-image: url('https://blog.amari.com/wp-content/uploads/2021/11/2.-Wat-Arun-The-Temple-of-Dawn-scaled.jpg');
+  background-size: cover;
+  background-position: center;
+  display: table;
+  background-attachment: fixed;
+}
+.box3{
+  height: 100vh;
+  width: 100%;
+  background-image: url('https://cdn.getyourguide.com/image/format=auto,fit=contain,gravity=auto,quality=60,width=1440,height=650,dpr=2/tour_img/86461785fa68771bbd2698a0357d6ef3b4292a81e000927d7eb5b17f4f796ccb.jpg');
+  background-size: cover;
+  background-position: center;
+  display: table;
+  background-attachment: fixed;
+}
+
+.box11{
+  height: 70vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+}
+.box21{
+  height: 70vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+}
+.box31{
+  height: 70vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+}
+.box4{
+  height: 100vh;
+  width: 100%;
+  background-image: url('https://cazloyd.com/wp-content/uploads/2023/08/Paddleboarding-The-Maldives-scaled.jpg.webp');
+  background-size: cover;
+  background-position: center;
+  display: table;
+  background-attachment: fixed;
+}
+
+.box5{
+  height: 100vh;
+  width: 100%;
+  background-image: url('https://assets.cntraveller.in/photos/64ec81607751da540426cd89/16:9/w_1280,c_limit/1288609237');
+  background-size: cover;
+  background-position: center;
+  display: table;
+  background-attachment: fixed;
+}
+.box6{
+  height: 100vh;
+  width: 100%;
+  background-image: url('https://assets-news.housing.com/news/wp-content/uploads/2022/08/23065553/Veitnam-feature-compressed.jpg');
+  background-size: cover;
+  background-position: center;
+  display: table;
+  background-attachment: fixed;
+}
+.box7{
+  height: 100vh;
+  width: 100%;
+  background-image: url('https://www.goatsontheroad.com/wp-content/uploads/2012/11/P1140149.jpg');
+  background-size: cover;
+  background-position: center;
+  display: table;
+  background-attachment: fixed;
+}
+
+.box41{
+  height: 70vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+}
+.box51{
+  height: 70vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+}
+.box61{
+  height: 70vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+}
+.box71{
+  height: 70vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+}
+
+
+.path{
+      font-size: 220px; 
+      font-weight: bold;            
+      color: transparent;       
+      -webkit-text-stroke: 2px white; 
+      font-family: Arial, Helvetica, sans-serif;
+      text-align: center;
+      justify-content: center;
+      align-items: center;
+      margin-top: 40vh;
+}
